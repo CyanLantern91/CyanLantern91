@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi everyone, I'm CyanLantern91 🌿
 
-<!--
-**CyanLantern91/CyanLantern91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lifelong learner. Platform engineer.
 
-Here are some ideas to get you started:
+> There is always a bug. 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Speaks Croatian & English.
+
+**What are you working on right now?**
+Around Kyiv, Ukraine; Exploring automation; Building a local-first app.
+
+**What do you do?**
+I'm a platform engineer. Creating with code. Based in Kyiv, Ukraine.
+
+**What do you work with?**
+`R` · `TypeScript & React` · `JavaScript & React` · `C` · `Python & Flask`.
+
+**What do you do outside of code?**
+Loves chess. Always up for a good book recommendation.
+
+**Any fun fact?**
+I prefer tabs, but I will not fight you about it.
